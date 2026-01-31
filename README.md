@@ -2,13 +2,6 @@
 
 Beginner calculator made with HTML, CSS, and JavaScript.
 
-## Live Demo (GitHub Pages)
-
-After you enable GitHub Pages, your site will be here:
+Hi hear is my Calculator , this is very begginer firendly do everyone so everyoen can use it or code in it .
 
 - https://majkan1.github.io/Calculator/
-
-## Run
-
-- Open `index.html` in Chrome/Edge
-- Or use VS Code Live Server
